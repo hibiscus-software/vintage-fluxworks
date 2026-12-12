@@ -1,0 +1,13 @@
+{
+  "type": "code",
+  "modid": "vintagefluxworks",
+  "name": "Vintage Fluxworks",
+  "authors": ["Hibiscus Software"],
+  "description": "",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.7"
+  }
+}
