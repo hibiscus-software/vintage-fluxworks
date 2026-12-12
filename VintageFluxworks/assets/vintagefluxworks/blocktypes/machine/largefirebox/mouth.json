@@ -1,0 +1,76 @@
+{
+  "code": "largefirebox-mouth",
+  "class": "vintagefluxworks.BlockLargeFireboxMouth",
+  "entityClass": "vintagefluxworks.LargeFirebox",
+  "variantgroups": [
+    { "code": "state", "states": ["unlit", "lit"] },
+    { "code": "side", "loadFromProperties": "abstract/horizontalorientation" }
+  ],
+  "behaviors": [
+    { "name": "HorizontalOrientable", "properties": { "drop": { "type": "block", "code": "largefirebox-mouth-unlit-north" } } }
+  ],
+  "creativeinventory": { "general": ["largefirebox-mouth-unlit-north"], "vintagefluxworks": ["largefirebox-mouth-unlit-north"] },
+  "shapeByType": {
+    "*-north": { "base": "vintagefluxworks:block/machine/largefirebox/mouth-{state}", "rotateY": 180 },
+    "*-east":  { "base": "vintagefluxworks:block/machine/largefirebox/mouth-{state}", "rotateY": 90 },
+    "*-south": { "base": "vintagefluxworks:block/machine/largefirebox/mouth-{state}", "rotateY": 0 },
+    "*-west":  { "base": "vintagefluxworks:block/machine/largefirebox/mouth-{state}", "rotateY": 270 }
+  },
+  "renderpass": "OpaqueNoCull",
+  "blockmaterial": "Brick",
+  "resistance": 4,
+  "requiredMiningTier": 2,
+  "sideopaque": { "all": false },
+  "sidesolid": { "all": true },
+  "lightAbsorption": 0,
+  "lightHsvByType": { "*-lit-*": [4, 6, 14] },
+  "sounds": {
+    "place": "game:block/ceramicplace",
+    "walk": "game:walk/stone"
+  },
+  "attributes": {
+    "fuelMinBurnTemperature": 1100,
+    "burnDurationMultiplier": 8.0,
+    "insulationBonusTemp": 100,
+    "heatingRatePerSecond": 4.0,
+    "coolingRatePerSecond": 1.5,
+    "heatOutputPerDegree": 0.05,
+    "minWorkingTemperature": 200,
+    "structureCheckIntervalMs": 3000,
+    "requiresIgnition": true,
+    "warmthBurning": 20,
+    "warmthPerDegree": 0.02,
+    "warmthMax": 10,
+    "soundVolume": 0.6,
+    "soundRange": 12,
+    "mouthParticlePos": [8, 6, -0.5],
+    "mouthParticles": [
+      {
+        "hsvaColor": [{ "avg": 30, "var": 20 }, { "avg": 255, "var": 50 }, { "avg": 255, "var": 50 }, { "avg": 255, "var": 0 }],
+        "gravityEffect": { "dist": "invexp", "avg": -0.1, "var": 0.4 },
+        "posOffset": [{ "avg": 0, "var": 0.25 }, { "avg": 0, "var": 0.08 }, { "avg": 0, "var": 0.25 }],
+        "velocity": [{ "avg": 0, "var": 0.15 }, { "avg": 0.5, "var": 0.1 }, { "avg": 0, "var": 0.15 }],
+        "quantity": { "avg": 0.04 },
+        "size": { "avg": 0.4, "var": 0 },
+        "sizeEvolve": { "transform": "quadratic", "factor": -0.7 },
+        "lifeLength": { "avg": 1.5 },
+        "vertexFlags": 128,
+        "windAffectednes": 0.2
+      },
+      {
+        "hsvaColor": [{ "avg": 20, "var": 20 }, { "avg": 255, "var": 50 }, { "avg": 255, "var": 50 }, { "avg": 255, "var": 0 }],
+        "opacityEvolve": { "transform": "quadratic", "factor": -16 },
+        "gravityEffect": { "avg": 0, "var": 0 },
+        "posOffset": [{ "avg": 0, "var": 0.2 }, { "avg": 0, "var": 0.05 }, { "avg": 0, "var": 0.2 }],
+        "velocity": [{ "avg": 0, "var": 0.05 }, { "avg": 0.12, "var": 0.05 }, { "avg": 0, "var": 0.05 }],
+        "quantity": { "avg": 0.4 },
+        "size": { "avg": 0.3, "var": 0.05 },
+        "lifeLength": { "avg": 0.25 },
+        "sizeEvolve": { "transform": "linear", "factor": 0.25 },
+        "particleModel": "Quad",
+        "vertexFlags": 128,
+        "windAffectednes": 0.3
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "code": "largefirebox-casing",
+  "class": "vintagefluxworks.BlockLargeFireboxPart",
+  "creativeinventory": { "general": ["*"], "vintagefluxworks": ["*"] },
+  "shape": { "base": "vintagefluxworks:block/machine/largefirebox/casing" },
+  "blockmaterial": "Brick",
+  "resistance": 3.5,
+  "requiredMiningTier": 2,
+  "sounds": {
+    "place": "game:block/ceramicplace",
+    "walk": "game:walk/stone"
+  }
+}

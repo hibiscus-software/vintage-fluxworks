@@ -1,0 +1,22 @@
+{
+  "code": "largefirebox-grate",
+  "class": "vintagefluxworks.BlockLargeFireboxPart",
+  "variantgroups": [
+    { "code": "state", "states": ["unlit", "lit"] }
+  ],
+  "creativeinventory": { "general": ["largefirebox-grate-unlit"], "vintagefluxworks": ["largefirebox-grate-unlit"] },
+  "shape": { "base": "vintagefluxworks:block/machine/largefirebox/grate-{state}" },
+  "renderpass": "OpaqueNoCull",
+  "blockmaterial": "Metal",
+  "resistance": 3.5,
+  "requiredMiningTier": 2,
+  "sideopaque": { "all": false },
+  "sidesolid": { "all": false },
+  "lightAbsorption": 0,
+  "lightHsvByType": { "*-lit": [4, 6, 16] },
+  "drops": [ { "type": "block", "code": "largefirebox-grate-unlit" } ],
+  "sounds": {
+    "place": "game:block/anvil",
+    "walk": "game:walk/stone"
+  }
+}

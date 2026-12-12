@@ -1,0 +1,38 @@
+{
+  "code": "largefirebox-outlet",
+  "class": "vintagefluxworks.BlockLargeFireboxOutlet",
+  "entityClass": "vintagefluxworks.LargeFireboxOutlet",
+  "variantgroups": [
+    { "code": "state", "states": ["unlit", "lit"] }
+  ],
+  "creativeinventory": { "general": ["largefirebox-outlet-unlit"], "vintagefluxworks": ["largefirebox-outlet-unlit"] },
+  "shape": { "base": "vintagefluxworks:block/machine/largefirebox/outlet-{state}" },
+  "blockmaterial": "Brick",
+  "resistance": 3.5,
+  "requiredMiningTier": 2,
+  "sideopaque": { "all": false },
+  "sidesolid": { "all": true },
+  "drops": [ { "type": "block", "code": "largefirebox-outlet-unlit" } ],
+  "sounds": {
+    "place": "game:block/ceramicplace",
+    "walk": "game:walk/stone"
+  },
+  "particlePropertiesByType": {
+    "*-lit": [
+      {
+        "hsvaColor": [{ "avg": 0, "var": 0 }, { "avg": 0, "var": 0 }, { "avg": 70, "var": 30 }, { "avg": 220, "var": 50 }],
+        "opacityEvolve": { "transform": "linear", "factor": -255 },
+        "gravityEffect": { "avg": 0, "var": 0 },
+        "posOffset": [{ "avg": 0, "var": 0.2 }, { "avg": 0.05, "var": 0 }, { "avg": 0, "var": 0.2 }],
+        "velocity": [{ "avg": 0, "var": 0.025 }, { "avg": 0.25, "var": 0.05 }, { "avg": 0, "var": 0.025 }],
+        "quantity": { "avg": 0.12 },
+        "size": { "avg": 0.4, "var": 0.05 },
+        "sizeEvolve": { "transform": "linear", "factor": 1.5 },
+        "particleModel": "Quad",
+        "lifeLength": { "avg": 18 },
+        "selfPropelled": true,
+        "windAffectednes": 0.7
+      }
+    ]
+  }
+}

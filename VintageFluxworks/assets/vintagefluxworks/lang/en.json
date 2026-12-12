@@ -1,2 +1,45 @@
 {
+  "game:tabname-vintagefluxworks": "Vintage Fluxworks",
+
+  "block-firebox-*": "Firebox",
+  "blockdesc-firebox-*": "Burns coal-grade fuel to produce heat. Machines placed on top draw heat from its grate.",
+
+  "block-largefirebox-casing": "Firebox Casing",
+  "block-largefirebox-mouth-*": "Large Firebox Mouth",
+  "block-largefirebox-grate-*": "Firebox Grate",
+  "block-largefirebox-outlet-*": "Heat Outlet",
+  "blockdesc-largefirebox-mouth-*": "Controller of the Large Firebox. Build a 3×3×3 of Firebox Casing around a Firebox Grate, with this in the middle of the front and a Heat Outlet in the middle of the top.",
+  "blockdesc-largefirebox-outlet-*": "Top centre of a Large Firebox. Machines placed on top draw heat from it.",
+
+  "block-heatprobe": "Heat Probe (debug)",
+  "blockdesc-heatprobe": "Reads the heat offered by the block below. Right-click to print the reading.",
+  "heatprobe-reading": "Heat below: {0} HU/s at {1}°C",
+  "heatprobe-nosource": "No heat source below",
+
+  "firebox-title": "Firebox",
+  "firebox-temperature": "Temperature: {0}°C",
+  "firebox-heatoutput": "Heat output: {0} HU/s",
+  "firebox-burntime": "Burning: {0} left",
+  "firebox-needsignition": "Unlit. Light it with a torch or firestarter.",
+  "firebox-invalidfuel": "Only coal-grade fuel burns hot enough (1100°C or more).",
+  "firebox-fuelcount": "Fuel: {0}",
+  "firebox-nofuel-info": "No fuel",
+
+  "firebox-fuel": "Fuel",
+  "firebox-temperature-label": "Temperature",
+  "firebox-heat-label": "Heat output",
+  "firebox-burntime-label": "Burn time",
+  "firebox-fuelinfo": "{0} burns at {1} °C",
+  "firebox-nofuel": "No fuel burning",
+  "firebox-timeleft": "{0} left",
+  "firebox-status-burning": "Burning",
+  "firebox-status-cooling": "Cooling",
+  "firebox-status-unlit-ignite": "Unlit: light it with a torch",
+  "firebox-status-unlit-empty": "Unlit: add coal",
+  "firebox-status-unformed": "Unformed",
+
+  "largefirebox-title": "Large Firebox",
+  "largefirebox-structure-ok": "Structure complete",
+  "largefirebox-structure-missing": "Incomplete: {0} blocks missing (sneak-click the mouth to show)",
+  "largefirebox-outlet-unlinked": "Not part of a complete Large Firebox"
 }

@@ -4,24 +4,28 @@
  * root directory of this project.
  */
 
-using Vintagestory.API.Client;
 using Vintagestory.API.Common;
-using Vintagestory.API.Server;
+using VintageFluxworks.Debugging;
+using VintageFluxworks.Firebox;
+using VintageFluxworks.LargeFirebox;
 
 namespace VintageFluxworks;
 
 public class VintageFluxworksModSystem : ModSystem
 {
+    public const string Domain = "vintagefluxworks";
+
     public override void Start(ICoreAPI api)
     {
-        Mod.Logger.Notification("Vintage Fluxworks loaded on the {0} side", api.Side);
-    }
+        api.RegisterBlockClass(Domain + ".BlockFirebox", typeof(BlockFirebox));
+        api.RegisterBlockEntityClass(Domain + ".Firebox", typeof(BlockEntityFirebox));
 
-    public override void StartServerSide(ICoreServerAPI api)
-    {
-    }
+        api.RegisterBlockClass(Domain + ".BlockLargeFireboxMouth", typeof(BlockLargeFireboxMouth));
+        api.RegisterBlockEntityClass(Domain + ".LargeFirebox", typeof(BlockEntityLargeFirebox));
+        api.RegisterBlockClass(Domain + ".BlockLargeFireboxPart", typeof(BlockLargeFireboxPart));
+        api.RegisterBlockClass(Domain + ".BlockLargeFireboxOutlet", typeof(BlockLargeFireboxOutlet));
+        api.RegisterBlockEntityClass(Domain + ".LargeFireboxOutlet", typeof(BlockEntityLargeFireboxOutlet));
 
-    public override void StartClientSide(ICoreClientAPI api)
-    {
+        api.RegisterBlockClass(Domain + ".BlockHeatProbe", typeof(BlockHeatProbe));
     }
 }

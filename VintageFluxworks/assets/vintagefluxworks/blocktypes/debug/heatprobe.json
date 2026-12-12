@@ -1,0 +1,15 @@
+{
+  "code": "heatprobe",
+  "class": "vintagefluxworks.BlockHeatProbe",
+  "creativeinventory": { "vintagefluxworks": ["*"] },
+  "drawtype": "Cube",
+  "textures": {
+    "all": { "base": "vintagefluxworks:block/material/steel" },
+    "down": { "base": "vintagefluxworks:block/material/grate-unlit" }
+  },
+  "blockmaterial": "Metal",
+  "resistance": 1,
+  "sounds": {
+    "walk": "game:walk/stone"
+  }
+}
